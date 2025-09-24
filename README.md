@@ -1,2 +1,1 @@
-# MY-TAST
- TAST OOP IN PYTHON 
+print("oop")
